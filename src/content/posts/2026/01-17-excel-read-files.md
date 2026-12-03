@@ -1,6 +1,6 @@
 ---
 title: Databricksのread_files関数でもExcelファイルを読み込みたい
-description: Databricksのread_files関数でExcelファイルを読み込む際の挙動について評価しました。
+description: Databricksのread_files関数でExcelファイルを読み込む際の挙動を、Free Editionで評価しました。Office Open XMLの構造を確認したうえで、日本語やフリガナを含むファイル、計算式を含むファイル、複数ファイル、サイズの大きいファイルなど、ケースごとの読み込み結果を紹介します。
 date: 2026-01-17
 lastModified: 2026-02-08
 tags:

@@ -1,6 +1,6 @@
 ---
 title: Rustでもメタプログラミングでto_stringしたい
-description: Rustでマクロを使用してコンパイル時に::std::fmt::Debugを自動で実装させる方法を確認します
+description: Rustの手続き型マクロを使って、構造体のフィールドを文字列化するDebugトレイトの実装をコンパイル時に自動生成する方法を確認します。実行時のリフレクションに頼れないRustで#[proc_macro_derive]を実装する流れを、マクロ本体と呼び出し側のアプリケーションに分けたワークスペース構成で解説します。
 date: 2022-10-10
 lastModified: 2022-11-23
 tags:

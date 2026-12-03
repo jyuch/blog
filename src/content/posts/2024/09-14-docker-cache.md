@@ -1,6 +1,6 @@
 ---
 title: Docker Buildxでもキャッシュしたい
-description: Docker Buildxでのキャッシュについての解説です
+description: Docker BuildxとBuildKitのキャッシュマウントを使って、イメージの再ビルドを高速化する方法を解説します。APT・DNF・YUMといったパッケージマネージャのキャッシュに加えて、RustのcargoやPythonのpipなどのビルドシステムで依存関係のダウンロードを再利用する書き方を紹介します。
 date: 2024-09-14
 lastModified: 2024-09-14
 tags:

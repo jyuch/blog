@@ -1,6 +1,6 @@
 ---
 title: WindowsでもPostgreSQLのデータディレクトリを移動したい
-description: Windowsにおいてインストール後のPostgreSQLのデータディレクトリに移動方法を解説しています
+description: WindowsにインストールしたPostgreSQLのデータベースクラスタを、別の場所に作り直す手順を解説します。サービスの停止からinitdbによるクラスタの再作成、旧サービスの削除、Windowsの再起動、pg_ctlによるサービスの再登録と起動、動作確認までを、PostgreSQL 11を例に説明します。
 date: 2021-11-08
 lastModified: 2022-11-23
 tags:

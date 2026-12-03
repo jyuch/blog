@@ -1,6 +1,6 @@
 ---
 title: k3sでもBuildKitを使用してイメージをビルドしたい
-description: k3s上でBuildKitを使用してコンテナイメージをビルドする方法を確認します
+description: 自宅サーバのk3s上で、BuildKitを使ってコンテナイメージをビルドする方法を確認します。Rustアプリケーションをマルチステージビルドするキャッシュマウント付きのDockerfileを用意し、k3s側にビルド用のPodを準備したうえで、BuildKitでビルドしたイメージをk3sから利用するまでを紹介します。
 date: 2022-11-12
 lastModified: 2022-11-23
 tags:

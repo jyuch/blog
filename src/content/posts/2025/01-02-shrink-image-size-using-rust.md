@@ -1,6 +1,6 @@
 ---
 title: RustでもAVIFフォーマットに変換して画像サイズを縮小したい
-description: Rustとimage-rsを使用して画像をavifフォーマットに変換する方法を紹介します。
+description: Rustの画像処理ライブラリimage-rsを使って、自炊したスキャン画像などのJPEGファイルをAVIFフォーマットに変換し、画像サイズを縮小するツールを作成しました。WebPではなくAVIFを選んだ理由や使用したライブラリを紹介したうえで、実際の画像で計測した縮小比と処理時間の結果についても紹介します。
 date: 2025-01-02
 lastModified: 2025-01-02
 tags:

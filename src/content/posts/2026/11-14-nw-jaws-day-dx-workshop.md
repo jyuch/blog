@@ -1,6 +1,6 @@
 ---
 title: NW-JAWS DAY 2026に参加してきたお話
-description: NW-JAWS DAY 2026に参加してAWS Direct Connect Resiliency Workshopに参加しました。
+description: NW-JAWS DAY 2026のAWS Direct Connect Resiliency Workshopに参加しました。Direct Connect GatewayとTransit Gatewayの構成で、BGPコミュニティ属性やAS_PATHプリペンド、ローカルプリファレンス、MEDによる経路制御を学びました。
 date: 2026-11-14
 lastModified: 2026-11-16
 tags:

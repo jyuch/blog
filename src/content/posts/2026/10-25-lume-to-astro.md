@@ -1,6 +1,6 @@
 ---
 title: （Denoへ）さようなら、いままでブログをありがとう
-description: DenoのEoLに備えてブログをLumeからAstroに移行しました。
+description: DenoがCloudflareに買収され、Deno Teamによる開発の終了が発表されたことを受けて、このブログをLumeからAstroに移行しました。移行先に求めた要件と選定理由、Astro標準に寄せた移行方針に加えて、Pagefindの廃止やフォント、画像のWebP変換、コードハイライトなどの変更点を紹介します。
 date: 2026-10-25
 lastModified: 2026-10-25
 tags:

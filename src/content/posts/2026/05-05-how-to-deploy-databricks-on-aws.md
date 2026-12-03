@@ -1,6 +1,6 @@
 ---
 title: はじめてのDatabricks on AWS
-description: DatabricksをAWS上に展開する際のプラクティスを解説します。
+description: DatabricksをAWS上に展開する際に知っておきたい前提知識とプラクティスを解説します。S3・EC2・VPC・IAMといったAWSリソースとUnity Catalog、ワークスペースの関係を整理し、VPCやサブネットの設計、命名規則、Terraformでのデプロイ、カタログとワークスペースの設計を紹介します。
 date: 2026-05-05
 lastModified: 2026-06-22
 tags:

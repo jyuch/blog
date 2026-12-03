@@ -1,6 +1,6 @@
 ---
 title: Data + AI World Tour Tokyo に参加してきたお話
-description: Databricks Data + AI World Tour Tokyo の参加記録です。
+description: Databricks Data + AI World Tour Tokyoの参加記録です。基調講演のテーマ「業務に役立つAIにはコンテキストが必要」を軸に、Lakehouse//RT、Unity Gateway、CustomerLake、Genieのハンズオン、ソニーやダイキンの事例セッションと感想をまとめました。
 date: 2026-11-29
 lastModified: 2026-11-29
 tags:

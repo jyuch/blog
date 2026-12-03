@@ -1,6 +1,6 @@
 ---
 title: PostgreSQLの自動バキューム・自動解析の発動条件を確認したい
-description: PostgreSQLの自動バキューム・自動解析の発動条件を解説しています
+description: 追記型アーキテクチャを採用するPostgreSQLで、不要なタプルを回収する自動バキュームと統計情報を更新する自動解析がいつ発動するのかを解説します。reltuplesとscale_factor、thresholdを使ったしきい値の計算式を確認し、実際のテーブルで更新や削除を行いながら発動のタイミングを検証します。
 date: 2021-11-01
 lastModified: 2022-11-23
 tags:

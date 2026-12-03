@@ -1,6 +1,6 @@
 ---
 title: Databricksでもdbtを動かしてみたい
-description: Databricksをターゲットとしてdbtを動かしてみます。
+description: Databricksをターゲットにしてdbtを動かしてみます。Spark Declarative Pipelinesと同様の機能を持つdbtについて、PATの発行や仮想環境へのdbt-databricksのセットアップから、サンプルデータとモデルの作成、dbt docsを使ったリネージの確認までを紹介します。
 date: 2026-09-05
 lastModified: 2026-09-05
 tags:

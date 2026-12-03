@@ -1,6 +1,6 @@
 ---
 title: ブログをはてなからGithub Pageに移したお話
-description: ブログをはてなブログからDenoおよびLumeを使用した静的サイトジェネレータに移行します
+description: 独自ドメインでブログを運営するため、はてなブログからDenoで動く静的サイトジェネレータLumeとGitHub Pagesに移行した記録です。テンプレートbase-blogをベースにしたサイトの作成から、GitHub Actionsでのビルドとデプロイの設定、不要なNetlify CMSの削除までを紹介します。
 date: 2022-10-15
 lastModified: 2022-11-23
 tags:

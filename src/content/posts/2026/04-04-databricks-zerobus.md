@@ -1,6 +1,6 @@
 ---
 title: Databricks Zerobus Ingestでサーバレスでリアルタイムにデータを流し込みたかった
-description: Databricks Zerobus Ingestでデータを流し込みたかったのですが、デフォルトストレージではだめでした。
+description: GAとなったDatabricksのZerobus Ingestで、Rustのクライアントからテーブルにデータを書き込もうとしたお話です。テーブル定義からのProtobufのスキーマ生成やクライアントの実装を紹介しますが、GA時に非対応の表記が消えていたデフォルトストレージのテーブルにはデータを流し込めませんでした。
 date: 2026-04-04
 lastModified: 2026-04-04
 tags:

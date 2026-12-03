@@ -1,6 +1,6 @@
 ---
 title: WindowsでもPostgreSQLのチューニングをしたい
-description: WindowsにおけるPostgreSQLのチューニングパラメータの解説をしています
+description: WindowsにPostgreSQLをインストールする際に設定すべきパラメータを解説します。インストール時に注意すべきデフォルトロケールとデータディレクトリ、インストール後に見直すセキュリティやメモリ、ストレージ、WAL関連のパラメータを取り上げ、ハードウェア構成に応じたチューニング例とベンチマーク結果を紹介します。
 date: 2021-11-08
 lastModified: 2022-11-23
 tags:

@@ -1,6 +1,6 @@
 ---
 title: WindowsでもOpenJDKを野良ビルドしたい
-description: ソースコードからOpenJDKをビルドする方法を確認します
+description: OpenJDKの中身を変更して検証する必要があったため、WindowsでソースコードからOpenJDKをビルドする方法を確認しました。英語版Windowsや必要な開発ツールなどの前提条件を確認し、OpenJDK 8・11・16から23までの各バージョンについて、ビルドに必要なツールや設定の違いを紹介します。
 date: 2024-12-20
 lastModified: 2024-12-29
 tags:

@@ -1,6 +1,6 @@
 ---
 title: Databricks SDKでも統合認証を使いたい
-description: Databricks SDKで統合認証を使う方法を確認します。
+description: Databricksの統合認証のうち、SDK・CLI・Terraformで共通して使える環境変数による認証を確認します。Databricks SDK for Pythonのサンプルコードで、CLIの認証情報やPersonal Access Token、サービスプリンシパルのシークレットを使用した認証を試します。
 date: 2026-08-14
 lastModified: 2026-08-14
 tags:

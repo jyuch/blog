@@ -1,6 +1,6 @@
 ---
 title: RustでもHickory DNSを使ってDNS Forwarderを実装したい
-description: RustからHickory DNSを使用してDNS Forwarderを実装する方法を確認します
+description: RustのDNSライブラリHickory DNSで、DNSフォワーダーを実装する方法を確認します。ドキュメントが追い付いていないhickory_serverのソースコードを読みながら、RequestHandlerトレイトを実装して固定応答を返すサーバを作り、上位のフルリゾルバにクエリを転送するまでを紹介します。
 date: 2024-04-01
 lastModified: 2024-06-03
 tags:

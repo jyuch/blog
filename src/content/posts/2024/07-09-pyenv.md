@@ -1,6 +1,6 @@
 ---
 title: Windowsでもpyenvを使いたい
-description: pyenv-winの紹介です
+description: WindowsでPythonのバージョンをシステム全体に影響させずに使い分けるため、pyenv-winを導入する手順を紹介します。リポジトリのクローンと環境変数やPATHの設定などの初回セットアップから、Pythonランタイムのインストール、フォルダ単位でのバージョン指定、パッケージのインストールまでを説明します。
 date: 2024-07-09
 lastModified: 2024-07-09
 tags:

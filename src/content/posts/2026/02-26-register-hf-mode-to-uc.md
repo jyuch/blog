@@ -1,6 +1,6 @@
 ---
 title: HFの埋め込みモデルをUCに登録してServing endpointsにデプロイしたい
-description: HFのモデルをUCに登録してServing endpointsに展開する方法を確認します。
+description: Databricks標準の埋め込みモデルは日本語に対応していないため、Hugging Faceの日本語対応埋め込みモデルをUnity Catalogに登録し、Model Servingのエンドポイントとして展開する方法を確認します。MLflowでのモデルのロギングから登録までを、ノートブックとともに紹介します。
 date: 2026-02-25
 lastModified: 2026-02-25
 tags:

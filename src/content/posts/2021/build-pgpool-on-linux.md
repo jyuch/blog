@@ -1,6 +1,6 @@
 ---
 title: Pgpool-IIを野良ビルドしてローカルインストールしたい
-description: LinuxにおいてPgpool-IIのビルドおよびインストールする方法を解説しています
+description: Ubuntu 20.04でPgpool-II 4.2をソースコードからビルドし、ローカルインストールする手順を解説します。前提となるPostgreSQLのインストールから、ソースコードのダウンロードと展開、ビルドとインストール、PATHの設定までを順を追って説明しているので、検証環境づくりに役立ちます。
 date: 2021-11-08
 lastModified: 2022-11-23
 tags:

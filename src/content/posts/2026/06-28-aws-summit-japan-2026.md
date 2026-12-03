@@ -1,6 +1,6 @@
 ---
 title: AWS Summit Japan 2026 に参加してきたお話
-description: AWS Summit Japan 2026 の参加記録です。
+description: AWS Summit Japan 2026の参加記録です。AIエージェントが当たり前になり、エージェントをいかにコスト効率よく作るかに関心が移ったと感じた印象と、一番興味深かったAWSのオントロジー製品Project Orion（現Context Ontology Accelerator）の展示を紹介します。
 date: 2026-06-28
 lastModified: 2026-08-04
 tags:

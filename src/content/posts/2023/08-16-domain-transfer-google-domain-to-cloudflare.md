@@ -1,6 +1,6 @@
 ---
 title: ドメインをGoogle DomainからCloudflareに移管したお話
-description: ドメインをGoogle DomainからCloudflareに移管したお知らせです
+description: GoogleがGoogle DomainsをSquarespaceに売却したことを受けて、このブログのjyuch.devドメインをCloudflare Registrarへ移管したお知らせです。Cloudflareが.devに対応したタイミングで行った移管の経緯と、年間の維持費についても簡単に紹介します。
 date: 2023-08-16
 lastModified: 2023-08-16
 tags:

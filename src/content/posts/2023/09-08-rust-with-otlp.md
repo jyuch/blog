@@ -1,6 +1,6 @@
 ---
 title: RustでもOTLPでJaegerにテレメトリを送りたい
-description: RustからOpenTelemetryプロトコルを使用してJaegerにテレメトリを送る方法を確認します
+description: RustアプリケーションからOpenTelemetryプロトコル（OTLP）でJaegerにトレースを送信する方法を確認します。OpenTelemetryの概要を説明したうえで、tracingクレートとopentelemetry関連クレートの初期化から、#[instrument]を使った計装までを解説します。
 date: 2023-09-18
 lastModified: 2024-12-29
 tags:

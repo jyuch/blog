@@ -1,6 +1,6 @@
 ---
 title: k3sでもローカルなDockerリポジトリを使用したい
-description: k3sからSonatype Nexusを使用したローカルのコンテナリポジトリにアクセスする方法を確認します
+description: k3sからSonatype Nexus Repository Managerによるローカルのコンテナレジストリを利用する方法を確認します。Docker HubのPull-throughキャッシュと独自イメージ用のリポジトリを1つのエンドポイントにまとめ、Dockerとk3sからアクセスするための設定を紹介します。
 date: 2022-11-16
 lastModified: 2022-11-23
 tags:

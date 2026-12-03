@@ -1,6 +1,6 @@
 ---
 title: PostgreSQLを野良ビルドしてローカルインストールしたい
-description: LinuxにおいてPostgreSQLのビルドおよびインストールする方法を解説しています
+description: Ubuntu 22.04でPostgreSQL 15をソースコードからビルドし、ローカルインストールする手順を解説します。LLVMによるJITコンパイル、lz4・zstdによる圧縮、ICUのサポートを有効にするためのライブラリの準備から、configure、ビルド、PATHの設定までを順を追って説明します。
 date: 2021-11-08
 lastModified: 2022-11-23
 tags:

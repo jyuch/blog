@@ -1,6 +1,6 @@
 ---
 title: DatabricksのSpark Declarative Pipelinesを使って簡易的な家計簿を作りたい
-description: Databricks Spark Declarative PipelinesとAI関数を使ってレシートのOCRと情報の抽出を行うパイプラインを実装します。
+description: DatabricksのSpark Declarative PipelinesとAI Functionsで、Volume上のレシート画像からOCRと日時・金額の抽出を行うパイプラインを実装します。ai_parse_documentによるOCR処理から、DABでの展開、抽出結果のダッシュボードでの可視化までを紹介します。
 date: 2026-04-29
 lastModified: 2026-04-29
 tags:

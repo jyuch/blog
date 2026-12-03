@@ -1,6 +1,6 @@
 ---
 title: PostgreSQL 18 の uuidv7 関数は単調性が保証されているから安心だねってお話
-description: PostgreSQL 18 の uuidv7 関数で生成されるUUIDv7は単調性が保証されていることと、保証するメカニズムについて解説します。
+description: PostgreSQL 18で追加されたuuidv7関数が生成するUUIDv7は、単調増加が保証されています。RFC9562で定義されたUUIDv7の構造を確認したうえで、タイムスタンプをサブミリ秒まで拡張し、衝突時に最小精度でインクリメントするPostgreSQLの実装をソースコードから読み解いて解説します。
 date: 2025-10-12
 lastModified: 2026-02-14
 tags:
