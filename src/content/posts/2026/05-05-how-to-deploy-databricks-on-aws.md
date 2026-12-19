@@ -323,17 +323,7 @@ Databricksは過去からの傾向として、新機能のPreviewはアメリカ
 
 ### 機能の名前がすごい勢いで変わるので、頑張って追従する
 
-Databricksはなぜかすごい勢いで機能の名前を変更します。
-
-ちょっと思い出すだけでもこのくらいあります。
-
-- AI Search（旧：Vector Search）
-- Genie One（旧：Databricks One）
-- Spark Declarative Pipelines（旧：Delta Live Table）
-- Declarative Automation Bundles（旧：Databricks Asset Bundles）
-- OpenSharing（旧：Delta Sharing）
-- Genie Agents（旧：Genie Spaces）
-- Unity Gateway（旧：Unity AI Gateway）← New!
+Databricksはなぜか[すごい勢いで機能の名前を変更](/posts/2026/12-19-databricks-renaming-hub/)します。
 
 まぁ、ブランディングとか関連機能との整合性とかあるのでしょうがないのかもしれませんが、他の人と機能のことを話す際に「この人はどっちで覚えてるだろうか」みたいな余計な気を遣わないといけないので少し面倒です。
 
